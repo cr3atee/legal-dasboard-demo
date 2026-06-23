@@ -1,0 +1,76 @@
+# Dependencies
+
+node_modules/
+
+# Builds
+
+dist/
+build/
+release/
+out/
+
+# Environment files
+
+.env
+.env.*
+!.env.example
+
+# Logs
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary files
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# SQLite / local data
+
+*.db
+*.sqlite
+*.sqlite3
+data/*.db-shm
+data/*.db-wal
+
+# Electron/Vite cache
+
+.vite/
+.cache/
+
+# Local backups
+
+backups/
+backup/
+*.local
+
+# Nested duplicate project
+legal-dashboard/
+/legal-dashboard-1.006-menu-widgets-themes/
+/legal-dashboard-login-animated-v1.003 (3).html
+
+# Runtime user data
+/data/preview-cache/
+/data/uploads/
+
+# Local development artifacts
+/current-changes.diff
+/legal-dashboard-for-chatgpt.zip
+/*.zip
+
+# Static design prototype
+/src/Legal-Dashboard-Static-Prototype/
+
+# Test artifacts
+/coverage/
+/test-results/
+/playwright-report/
